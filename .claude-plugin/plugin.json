@@ -1,0 +1,26 @@
+{
+  "name": "unity-vr-kit",
+  "displayName": "Unity VR Kit",
+  "version": "0.2.0",
+  "description": "Production pipeline for Unity VR games (Meta Quest standalone, PC VR over Link / SteamVR): concept → foundation (world, graphics, sky, clouds, water, core action and feel) → gameplay → story and content → polish = complete game v1, with optional release and live phases; self-describing phase gates, test-first gameplay loop, scene builders, Unity verify gate, fresh-context design/code/art review, playtests and performance. Game-specific values live in each project's .claude/project.env.",
+  "keywords": [
+    "agent-workflow",
+    "game-design",
+    "gamedev",
+    "meta-quest",
+    "openxr",
+    "pcvr",
+    "playtest",
+    "production-pipeline",
+    "quest",
+    "release",
+    "unity",
+    "vr",
+    "xr"
+  ],
+  "dependencies": [
+    "unity@claude-plugins-official",
+    "meta-vr@meta-vr",
+    "context7@claude-plugins-official"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "unity-vr-kit",
+  "owner": {
+    "name": "unity-vr-kit maintainers"
+  },
+  "plugins": [
+    {
+      "name": "unity-vr-kit",
+      "source": "./"
+    }
+  ],
+  "description": "Unity VR game production pipeline (skills, agents, hooks, tools) for Claude Code — from concept to a complete game",
+  "allowCrossMarketplaceDependenciesOn": [
+    "claude-plugins-official",
+    "meta-vr"
+  ]
+}

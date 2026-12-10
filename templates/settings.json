@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unity status:*)",
+      "Bash(unity command scene list_open:*)",
+      "Bash(unity command scene get_hierarchy:*)",
+      "Bash(unity command console get:*)",
+      "Bash(unity command component get_fields:*)",
+      "Bash(unity command gameobject find:*)",
+      "Bash(unity command script recompile_status:*)",
+      "Bash(adb devices:*)",
+      "Bash(unity command capture game_view:*)"
+    ],
+    "deny": [
+      "Bash(unity self-update:*)"
+    ]
+  },
+  "extraKnownMarketplaces": {
+    "unity-vr-kit": {
+      "source": {
+        "source": "github",
+        "repo": "OWNER/unity-vr-kit"
+      }
+    },
+    "meta-vr": {
+      "source": {
+        "source": "github",
+        "repo": "meta-quest/agentic-tools"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "unity-vr-kit@unity-vr-kit": true,
+    "unity@claude-plugins-official": true,
+    "meta-vr@meta-vr": true,
+    "context7@claude-plugins-official": true
+  }
+}
